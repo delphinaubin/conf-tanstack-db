@@ -1,0 +1,42 @@
+### List todos
+GET http://localhost:3002/todos
+
+
+### Create todos
+POST http://localhost:3002/todos
+Content-Type: application/json
+
+{
+  "name": "Faire la vaisselle",
+  "isDone": true
+}
+
+
+### Create todos
+POST http://localhost:3002/todos
+Content-Type: application/json
+
+{
+  "name": "Test Tanstack DB",
+  "isDone": false
+}
+
+### Update Todo
+PUT http://localhost:3002/todos/0a7d1927-5c70-48d4-9661-be3886209b36
+Content-Type: application/json
+
+{
+  "name": "Test Tanstack DB ***",
+  "isDone": false
+}
+
+
+
+#### Electric
+
+GET http://localhost:3000/v1/shape?table="Todo"&offset=-1
+
+###
+
+
+
